@@ -1,0 +1,15 @@
+# PlatformIO (old + new)
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Editors/OS noise
+.vscode/
+.idea/
+.DS_Store
+*.swp
+__pycache__/
+*.pyc
+
+# Secrets (if you use it)
+include/secret.h
